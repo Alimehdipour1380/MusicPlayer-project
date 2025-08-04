@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>🎵 موزیک پلیر حرفه‌ای</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="player-container">
+    <header>
+      <h1>🎵 Music Player</h1>
+    </header>
+    <div class="player">
+      <div class="now-playing">
+        <div id="track-info">
+          <h2 id="track-title">--</h2>
+          <p id="track-artist">--</p>
+        </div>
+        <audio id="audio" preload="metadata"></audio>
+      </div>
+
+      <div class="controls">
+        <button id="prev-btn" title="آهنگ قبلی">⏮️</button>
+        <button id="play-btn" title="پخش / توقف">▶️</button>
+        <button id="next-btn" title="آهنگ بعدی">⏭️</button>
+      </div>
+
+      <div class="progress-container">
+        <span id="current-time">0:00</span>
+        <input type="range" id="progress-bar" value="0" min="0" max="100" />
+        <span id="duration">0:00</span>
+      </div>
+
+      <div class="volume-container">
+        <label for="volume">ولوم</label>
+        <input type="range" id="volume" min="0" max="1" step="0.01" value="0.7" />
+      </div>
+
+      <div class="playlist">
+        <h3>پلی‌لیست</h3>
+        <ul id="playlist-list"></ul>
+      </div>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>

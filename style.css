@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #121212;
+  color: #f0f0f0;
+  font-family: 'Vazirmatn', sans-serif, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.player-container {
+  background: #1f1f1f;
+  border-radius: 12px;
+  width: 350px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #ff6f61;
+  letter-spacing: 1px;
+}
+
+.now-playing {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#track-title {
+  font-size: 1.3rem;
+  margin: 0;
+  font-weight: 600;
+  color: #fff;
+}
+
+#track-artist {
+  font-size: 1rem;
+  color: #bbb;
+  margin-top: 4px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.controls button {
+  background: #ff6f61;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(255,111,97,0.6);
+  transition: background-color 0.3s ease;
+}
+
+.controls button:hover {
+  background: #e85b50;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+#current-time, #duration {
+  font-size: 0.9rem;
+  width: 40px;
+  text-align: center;
+  color: #ddd;
+}
+
+#progress-bar {
+  flex-grow: 1;
+  cursor: pointer;
+  height: 8px;
+  border-radius: 8px;
+  background: #444;
+  -webkit-appearance: none;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.7);
+}
+
+#progress-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #ff6f61;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: -5px;
+  box-shadow: 0 0 8px #ff6f61aa;
+  transition: transform 0.2s ease;
+}
+
+#progress-bar:hover::-webkit-slider-thumb {
+  transform: scale(1.2);
+}
+
+#progress-bar::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: #ff6f61;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 8px #ff6f61aa;
+  transition: transform 0.2s ease;
+}
+
+#progress-bar:hover::-moz-range-thumb {
+  transform: scale(1.2);
+}
+
+.volume-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.volume-container label {
+  font-weight: 600;
+  color: #ff6f61;
+  user-select: none;
+  width: 40px;
+}
+
+#volume {
+  flex-grow: 1;
+  cursor: pointer;
+  height: 8px;
+  border-radius: 8px;
+  background: #444;
+  -webkit-appearance: none;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.7);
+}
+
+#volume::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #ff6f61;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: -5px;
+  box-shadow: 0 0 8px #ff6f61aa;
+  transition: transform 0.2s ease;
+}
+
+#volume:hover::-webkit-slider-thumb {
+  transform: scale(1.2);
+}
+
+#volume::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: #ff6f61;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 8px #ff6f61aa;
+  transition: transform 0.2s ease;
+}
+
+#volume:hover::-moz-range-thumb {
+  transform: scale(1.2);
+}
+
+.playlist {
+  max-height: 220px;
+  overflow-y: auto;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+.playlist h3 {
+  margin: 0 0 10px 0;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-align: center;
+  color: #ff6f61;
+}
+
+#playlist-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#playlist-list li {
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.25s ease;
+  color: #ddd;
+}
+
+#playlist-list li:hover {
+  background-color: #ff6f61;
+  color: #fff;
+}
+
+#playlist-list li.active {
+  background-color: #ff6f61;
+  color: #fff;
+  font-weight: 700;
+}
